@@ -5,6 +5,10 @@ export function NewHero() {
     document.getElementById('plans')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const scrollToAbout = () => {
+    document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
     <section id="home" className="pt-32 pb-20 bg-gradient-to-br from-green-50 via-white to-green-50">
       <div className="max-w-7xl mx-auto px-6">
@@ -64,7 +68,10 @@ export function NewHero() {
                 Agendar Consulta
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
-              <button className="border-2 border-gray-300 hover:border-green-600 text-gray-700 hover:text-green-600 px-8 py-4 rounded-xl font-semibold transition-all">
+              <button 
+                onClick={scrollToAbout}
+                className="border-2 border-gray-300 hover:border-green-600 text-gray-700 hover:text-green-600 px-8 py-4 rounded-xl font-semibold transition-all"
+              >
                 Conhecer Mais
               </button>
             </div>
